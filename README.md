@@ -94,6 +94,10 @@ The flight prints (times removed, some lines left out):
 
 `Goal reached` and then `Landed and disarmed` means it worked.
 
+![Gazebo: the drone in front of the first wall, then on its way around it](docs/images/gazebo_flight.png)
+
+Your drone may take the other side of the wall. Both ways are equally good here, so the path is not the same in every flight.
+
 ## See the difference
 
 Stop all terminals and start 1, 2 and 3 again. In terminal 2, turn the avoidance off:
