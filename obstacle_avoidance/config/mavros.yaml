@@ -1,0 +1,4 @@
+# The distances are already in ArduPilot's direction: front first, then clockwise
+/**/obstacle:
+  ros__parameters:
+    mav_frame: BODY_FRD

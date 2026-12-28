@@ -1,0 +1,35 @@
+# Loaded after ArduPilot's gazebo-iris.parm
+
+# Lidar distances arrive over MAVLink
+PRX1_TYPE       2
+# Ignore the ground when the drone tilts
+PRX_IGN_GND     1
+
+# BendyRuler: look for a clear direction towards the goal, up to 5 m ahead
+OA_TYPE         1
+OA_BR_LOOKAHEAD 5
+# Try to stay this many metres away from obstacles
+OA_MARGIN_MAX   2
+# GUIDED position targets use the waypoint controller, which BendyRuler needs
+GUID_OPTIONS    64
+
+# Obstacle memory. The default of 100 points can fill up near a long wall,
+# and then ArduPilot ignores every new obstacle
+OA_DB_SIZE      500
+OA_DB_QUEUE_SIZE 200
+# Store only points within 7 m. Far points are less exact and close real gaps
+OA_DB_DIST_MAX  7
+# Our distances come in steps of 5 degrees: half of that, plus a little
+OA_DB_BEAM_WIDTH 3
+
+# Slow flight, 2 m/s
+WPNAV_SPEED     200
+
+# If MAVROS stops, no lidar data arrives any more. Then land after 3 seconds.
+# ArduPilot must watch MAVROS (system 1) for this, not MAVProxy (255)
+FS_GCS_ENABLE   5
+FS_GCS_TIMEOUT  3
+SYSID_MYGCS     1
+
+# Precision landing is not used here
+PLND_ENABLED    0
