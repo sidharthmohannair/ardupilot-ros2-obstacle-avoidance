@@ -18,8 +18,8 @@ PROXIMITY = 1 << 25  # "distance sensor works" bit in ArduPilot's status message
 
 
 class FlyToGoal(Node):
-    def __init__(self):
-        super().__init__('fly_to_goal')
+    def __init__(self, name='fly_to_goal'):
+        super().__init__(name)
         self.east = self.number('east', 0.0)
         self.north = self.number('north', 25.0)
         self.altitude = self.number('altitude', 3.0)

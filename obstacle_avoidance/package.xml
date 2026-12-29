@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>obstacle_avoidance</name>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <description>Fly an ArduPilot drone to a goal and around obstacles with a lidar</description>
   <maintainer email="sidharthmohannair@users.noreply.github.com">Sidharth Mohan Nair</maintainer>
   <license>MIT</license>

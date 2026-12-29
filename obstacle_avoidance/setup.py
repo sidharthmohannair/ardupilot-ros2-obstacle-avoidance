@@ -5,7 +5,7 @@ from setuptools import setup
 name = 'obstacle_avoidance'
 setup(
     name=name,
-    version='0.1.0',
+    version='0.2.0',
     packages=[name],
     data_files=[
         ('share/ament_index/resource_index/packages', ['resource/' + name]),
@@ -21,5 +21,7 @@ setup(
     entry_points={'console_scripts': [
         'lidar_to_ardupilot = obstacle_avoidance.lidar_to_ardupilot:main',
         'fly_to_goal = obstacle_avoidance.fly_to_goal:main',
+        'fly_with_map = obstacle_avoidance.fly_with_map:main',
+        'land_if_silent = obstacle_avoidance.land_if_silent:main',
     ]},
 )

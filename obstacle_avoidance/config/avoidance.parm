@@ -31,5 +31,9 @@ FS_GCS_ENABLE   5
 FS_GCS_TIMEOUT  3
 SYSID_MYGCS     1
 
+# For fly_with_map: our planner keeps the distance. Otherwise ArduPilot stops the
+# drone about 2 m from an obstacle, and it hangs in front of narrow gaps
+AVOID_ENABLE    0
+
 # Precision landing is not used here
 PLND_ENABLED    0

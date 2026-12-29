@@ -1,4 +1,4 @@
-"""Start the lidar bridge, MAVROS and the lidar converter."""
+"""Start the lidar bridge, MAVROS, the lidar converter and the watch program."""
 import os
 
 from ament_index_python.packages import get_package_share_directory
@@ -27,4 +27,6 @@ def generate_launch_description():
                 {'fcu_url': LaunchConfiguration('fcu_url')},
             ]),
         Node(package='obstacle_avoidance', executable='lidar_to_ardupilot', output='screen'),
+        # Only for fly_with_map: lands the drone if that program dies
+        Node(package='obstacle_avoidance', executable='land_if_silent', output='screen'),
     ])
